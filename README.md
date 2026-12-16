@@ -1,6 +1,7 @@
 <h1 style="text-align: center;">WELCOME TO CRASHLOOP!!</h1>
 <img width="2950" height="1080" alt="656099579-367faf4e-c4a2-4d10-a552-f84ee54b084d" src="https://github.com/user-attachments/assets/bb182859-8ad5-4022-a84e-0cfe56ff3e4c" />
 <p>hello, and welcome to CrashLoop repository</p>
+<p>VERSION: 0.6P</p>p>
 <p>GAME STATUS:EARLY PROTOTYPE</p>
 <p>GAME GENRE: FIGHTING/BOSSRUSH</p>
 <p>LINKS: https://crashloopall.neocities.org/</p>
