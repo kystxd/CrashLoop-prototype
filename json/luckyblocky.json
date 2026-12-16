@@ -1,0 +1,30 @@
+{
+  "boss_id": "Ruth",
+  "display_name": "Luckyblocky",
+  "sector": "desktop",
+  "stats": {
+    "max_hp": 50000,
+    "move_speed": 6.5,
+    "crit_chance": 0.40
+  },
+  "attacks": [
+    {
+      "name": "Revolver Shot",
+      "damage": 60,
+      "cooldown": 4.0,
+      "is_ranged": true
+    },
+    {
+      "name": "Fate Cards",
+      "damage": 40,
+      "cooldown": 5.0,
+      "random_effects": ["stun", "speed_up", "reverse_controls"]
+    },
+    {
+      "name": "Cane Smash",
+      "damage": 70,
+      "cooldown": 1.5,
+      "is_ranged": false
+    }
+  ]
+}

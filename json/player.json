@@ -1,0 +1,25 @@
+{
+   " char_id":"test",
+   "name":"test_guy",
+   "sector":"desktop",
+   "stats":{
+    "max_hp":300,
+    "move_speed": 8.0,
+    "jump_force": 9.0,
+    "crit_chance": 0.5
+   },
+   "ability":[
+    {
+        "slot": "M1",
+        "name":"basic_slash",
+        "damage": 25,
+        "cooldown": 0.4
+    },
+    {
+        "slot": "E",
+        "name": "heavy_hit",
+        "damage": 60,
+        "cooldown": 3
+    }
+    ]
+}
