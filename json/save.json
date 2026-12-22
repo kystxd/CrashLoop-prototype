@@ -1,0 +1,27 @@
+{
+    "id": 1,
+    "nickname": "",
+    "playtime": 0,
+    "bosses":[
+        {
+            "name": "LuckyBlocky",
+            "win": 0,
+            "lose": 0
+        },
+        {
+            "name": "Knight",
+            "win": 0,
+            "lose": 0 
+        },
+        {
+            "name": "CIH",
+            "win": 0,
+            "lose": 0
+        },
+        {
+            "name": "Snow",
+            "win": 0,
+            "lose": 0
+        }
+    ]
+}
